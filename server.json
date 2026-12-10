@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Jennifer249/audio2text-app-mcp",
+  "title": "Audio To Text MCP Server",
+  "description": "Fast browser-based AI audio transcription with speaker labels. Audio To Text converts podcasts, inte",
+  "websiteUrl": "https://audio2text.app/",
+  "repository": {
+    "url": "https://github.com/Jennifer249/audio2text-app-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://audio2text.app/"
+    }
+  ]
+}
